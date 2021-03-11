@@ -1,8 +1,8 @@
 # About this page
-This page contains the documentation of the anonymisation GUI. This GUI is intended to anonymise ``.eeg`` files which follow the Deltamed format (coh3). You can access this page from the application using the menu ``Help > Online documentation``.
+This page contains the documentation of the anonymisation GUI (Graphical User Interface). This GUI is intended to anonymise ``.eeg`` files which follow the Deltamed format (coh3). You can access this page from the application using the menu ``Help > Online documentation``.
 
 # How to install this tool
-The anonymisation tool is packaged for Windows only. You can find all the tools related to this project in the release page of this repository.
+The anonymisation tool is packaged for Windows only. You can find all the tools related to this project on the [release page](https://github.com/2010019970909/deltamed_coherence_openutils/releases) of this repository.
 
 To use the anonymisation GUI no installation is needed, you should only click on the application 
 ``EEG_anonymiser.exe``.
