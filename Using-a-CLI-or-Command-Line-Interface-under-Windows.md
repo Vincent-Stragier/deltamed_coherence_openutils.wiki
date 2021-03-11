@@ -45,3 +45,34 @@ Sometime you can use the key ``Tab`` to autocomplete a command or a path that yo
 ### Cancel a task
 You can use ``Ctrl`` + ``C``. However, it is not always the case (in some applications, you need to use ``:q`` to leave the application).
 
+# Use Python
+You can start a Python interpreter in any of the previous console. First, you need to [install it (here Python 3.8.8, 32 bits is used)](https://www.python.org/downloads/release/python-388/). If you can, use the 32 bis (x86) Windows installer. Then you can launch it:
+
+## Launch the Python interpreter in the console
+``python`` or ``py`` or even ``py -3.8`` to insure the version you are using (you can also specify if you want to use a 32 or 64 bits version ``py -3.8-32``).
+
+## Launch the interactive Python interpreter
+``ipython`` acts like ``python`` but it handle interactive operations, like multilines code, and colors.
+
+## Launch a script
+If you want to start a script, you can type in:
+
+``py -3.8 script.py`` or ``ipython script.py`` to run the script.
+
+## Launch a script in interactive mode
+Just add the option ``-i`` before the path to the script:
+
+``py -3.8 -i ../scripts/script.py``
+
+At the end of the script execution, Python will continue to run and you will be able to interact with the variables or the Python script. It is an advanced feature.
+
+## Install some Python packages
+When runing Python scripts, it is sometimes necessary to install some Python packages to be able to run the scripts. To do so, there is a lot of ways, but you can simply use ``pip`` which is installed alongside Python (when using the Windows installer). 
+### The bad way
+When going throught the package documentation, you often see the ``pip`` command, like ``pip install package_name``. You can use it, but it is far from ideal.
+
+### The good way
+It is better to use ``py -3.8-32 -m pip install package_name``. If you have more than one package, you can append them to the command.
+
+### The near ideal way
+The near ideal way is to use the provided [requirements file](https://github.com/2010019970909/deltamed_coherence_openutils/blob/main/requirements.txt) and to run ``py -3.8-32 -m pip install -r ./path/to/requirements.txt``. This file can be generate easily with the pipreqs Python package (running ``pipreqs .\`` will generate the file).
