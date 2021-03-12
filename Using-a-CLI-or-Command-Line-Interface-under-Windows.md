@@ -14,11 +14,11 @@ Press the keys ``Windows`` + ``R`` and type ``cmd`` or ``powershell``, then hit 
 ## Using only shortcuts
 This technique differs depending of your operating system language, mine is French and thus I use the two following shortcuts:
 
-``Windows`` + ``R`` followed by ``Windows`` + ``I`` (PowerShell with the user right, I mostly use this one, it is faster to launch on any recent Windows equiped computer)
+``Windows`` + ``R`` followed by ``I`` (PowerShell with the user right, I mostly use this one, it is faster to launch on any recent Windows equiped computer)
 
 or
 
-``Windows`` + ``R`` followed by ``Windows`` + ``A`` and ``Enter`` (PowerShell with the admin right, do not use it, we do not need it here)
+``Windows`` + ``R`` followed by ``A`` and ``Enter`` (PowerShell with the admin right, do not use it, we do not need it here)
 
 ## Open PowerShell in a specific folder using the file explorer.
 In your folder, press the ``Shift`` key and press the mouse right button, then select ``Open PowerShell here``. I also use this method a lot.
@@ -76,3 +76,18 @@ It is better to use ``py -3.8-32 -m pip install package_name``. If you have more
 
 ### The near ideal way
 The near ideal way is to use the provided [requirements file](https://github.com/2010019970909/deltamed_coherence_openutils/blob/main/requirements.txt) and to run ``py -3.8-32 -m pip install -r ./path/to/requirements.txt``. This file can be generate easily with the pipreqs Python package (running ``pipreqs .\`` will generate the file).
+
+# And here?
+In this project, you can either use an executable or the Python script. The scripts are used mainly during the development and you need Python and the associated package to use them. Whereas the executable can be used on Windows 10 (32 or 64 bits) and are standalone (no need to install Python, etc.).
+
+If you use the scrip you will write something like:
+```bash
+C:\Users\vince> py path/to/script.py argment --option argument
+```
+
+Otherwise, with the executable you will write:
+```bash
+C:\Users\vince> path/to/executable.exe argment --option argument
+```
+
+In the other pages, the usage of each tool will be explaned. Note that there is four scripts and associated executables. Among the scripts and executables, there is one GUI (Graphical User Interface).
