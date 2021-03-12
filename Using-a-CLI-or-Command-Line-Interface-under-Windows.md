@@ -80,7 +80,7 @@ The near ideal way is to use the provided [requirements file](https://github.com
 # And here?
 In this project, you can either use an executable or the Python script. The scripts are used mainly during the development and you need Python and the associated package to use them. Whereas the executable can be used on Windows 10 (32 or 64 bits) and are standalone (no need to install Python, etc.).
 
-If you use the scrip you will write something like:
+If you use the script you will write something like:
 ```bash
 C:\Users\vince> py path/to/script.py argment --option argument
 ```
