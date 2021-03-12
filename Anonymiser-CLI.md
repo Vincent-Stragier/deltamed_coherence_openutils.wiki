@@ -23,7 +23,7 @@ N.B.: ``.\path\to\anonymiser.exe -h`` and ``py -3.8 .\path\to\anonymiser.py -h``
 
 The positional argument ``path`` must always be provided. Then if you do not want to anonymise the dataset inplace, you must provide the optional argument ``-dp path/to/anonymised/dataset`` or ``--destination_path path/to/anonymised/dataset``.
 
-The optional argument is used to specify if you want to replace the content of the field name with the name of the parent folder in which the file to anonimyse seats.
+The optional argument ``-fn`` or ``--parent_folder_as_name_field`` is used to specify if you want to replace the content of the field name with the name of the parent folder in which the file to anonimyse will seat.
 
 And finally you can provide the argument ``-y``, ``--yes`` or ``-n``, ``--no`` to execute the script directly or to quit it after prompting the parsed arguments.
 
