@@ -43,7 +43,7 @@ Sometime you can use the key ``Tab`` to autocomplete a command or a path that yo
 ``ls`` is exclusive to Powershell and allows you to display the content of the current working directory. ``dir`` can be used in both interpreters.
 
 ### Cancel a task
-You can use ``Ctrl`` + ``C``. However, it is not always the case (in some applications, you need to use ``:q`` to leave the application).
+You can use ``Ctrl`` + ``C``. However, it is not always the case (in some applications, you need to use ``:q`` to leave the application). Note that when you are in the Python interpreter you have to write ``exit()`` or ``Ctrl`` + ``Z``.
 
 # Use Python
 You can start a Python interpreter in any of the previous console. First, you need to [install it (here Python 3.8.8, 32 bits is used)](https://www.python.org/downloads/release/python-388/). If you can, use the 32 bis (x86) Windows installer. Then you can launch it:
