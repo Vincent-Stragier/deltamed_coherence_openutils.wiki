@@ -1,0 +1,1 @@
+This project is part of my master dissertation. The aim is to implement tools helping neurologists to build a specialised epilepsy dataset.
